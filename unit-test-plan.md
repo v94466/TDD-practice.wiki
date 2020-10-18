@@ -34,8 +34,8 @@
 - it should return 'hello' when the provided array is ['hello']
 
 ### Describe mid
-- it should return 5 when the array is [6, 4, 9]
-- it should return 8 when the array is [8, 7, 3]
+- it should return 4 when the array is [6, 4, 9]
+- it should return 7 when the array is [8, 7, 3]
 - it should return ["paul","sam"] when array is ["johny", "paul", "sam","veer"]
 
 ### Describe total
