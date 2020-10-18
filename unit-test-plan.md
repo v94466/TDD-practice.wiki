@@ -7,7 +7,7 @@
 ### Describe tail
 
 - it should return null when the provided array is empty []
-- it should return 3 when the provided array is [1, 2, 3]
+- it should return 7 when the provided array is [5, 6, 7]
 - it should return 'hello' when the provided array is ['hello']
 
 ### Describe product
