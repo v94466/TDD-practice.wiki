@@ -22,3 +22,40 @@
 - it should return 6 when number 6 and 6
 - it should return 1.1 when number 1.5 and 1.1
 
+### Describe max
+
+- it should return 7 when number 4 and 7
+- it should return 5 when number 5 and 5
+- it should return 2.3 when number 1.4 and 2.3
+
+### Describe head
+- it should return null when the provided array is empty []
+- it should return 4 when the provided array is [4, 3, 2]
+- it should return 'hello' when the provided array is ['hello']
+
+### Describe mid
+- it should return 5 when the array is [6, 4, 9]
+- it should return 8 when the array is [8, 7, 3]
+- it should return ["paul","sam"] when array is ["johny", "paul", "sam","veer"]
+
+### Describe total
+- it should return 14 when array is [4,4,6]
+- it should return 0 when array is empty []
+
+### Describe average 
+- it should return null when array is empty []
+- it should return 6 when array is [4, 6, 8]
+
+### Describe smallest
+- it should return 6 when array is [6, 7, 8]
+- it should return null when array is empty []
+
+### Describe largest
+- it should return null when the provided array is empty []
+- it should return 8 when the provided array is [5, 8, 3]
+
+### Describe merge
+- it should return null when the both arrays are empty []
+- it should return [5, -8, 6, 0] when the arr1 is [5, 6] and arr2 is [-8, 0]
+- it should return [7, 9] when the arr1[7, 9] and arr2 is empty []
+
